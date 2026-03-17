@@ -1,0 +1,8 @@
+{
+  "name": "TrackMySubs",
+  "description": "Premium AI-powered fintech platform to detect, track, and manage subscriptions with intelligent insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
